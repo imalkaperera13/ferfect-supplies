@@ -1,0 +1,240 @@
+
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background:url(../image/background.jpg);
+   
+  
+
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color:  #634b36;
+    padding: 10px 20px;
+}
+
+.logo img {
+    height: 50px;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.hero {
+    text-align: center;
+    padding: 4rem 1rem;
+    margin-bottom: 3rem;
+    position: relative;
+}
+
+
+
+.hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.hero .btn {
+    background-color: #5180e6;
+    color: #ffffff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 1.2rem;
+    transition: background-color 0.3s ease;
+}
+
+.hero .btn:hover {
+    background-color: #4169b3;
+}
+
+.shop-icon{
+    max-width: 100px;
+    margin-bottom: 20px;
+}
+.about-us {
+    padding: 50px 20px;
+    text-align: center;
+    
+}
+
+.about-us-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    border-radius: 10px; 
+    background-color: rgb(221, 182, 172) ;
+}
+
+.about-us-container img {
+    max-width: 100px;
+    margin-bottom: 20px;
+}
+
+.about-us-container h2 {
+    font-size: 2rem;
+    color: #34495E;
+    margin-bottom: 20px;
+}
+
+.about-us-container p {
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.about-us-container .btn {
+    background-color: #5180e6;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.customer-reviews {
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 20px;
+    background:rgb(221, 182, 172);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.customer-reviews h2 {
+    font-size: 2rem;
+    color: #34495E;
+    margin-bottom: 20px;
+}
+
+.review-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    overflow-x: auto; 
+    padding: 10px;
+}
+
+.customer-review {
+    flex: 0 0 auto; 
+    padding: 20px;
+    background: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    min-width: 300px;
+}
+
+.review-content {
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 15px;
+    font-style: italic;
+}
+
+.customer-info {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.customer-name {
+    font-size: 18px;
+    font-weight: bold;
+    color: #34495E;
+}
+
+.customer-rating {
+    display: flex;
+    gap: 5px;
+}
+
+/* Footer Styles */
+footer {
+    background-color: #39210d;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.footer-section {
+    display: flex;
+    align-items: center;
+}
+
+.footer-icon {
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
+}
+
+.footer-bottom {
+    margin-top: 20px;
+}
+
+.slideshow-container {
+    max-width: 1360px;
+    position: relative;
+    margin: auto;
+}
+.mySlides {
+    display: none;
+}
+img {
+    vertical-align: middle;
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+
+}
+.text {
+    color: #f2f2f2;
+    font-size: 20px;
+    padding: 8px 12px;
+    position: absolute;
+    bottom: 8px;
+    width: 100%;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+.fade {
+    animation-name: fade;
+    animation-duration: 1.5s;
+}
+@keyframes fade {
+    from {opacity: .4} 
+    to {opacity: 1}
+}
+

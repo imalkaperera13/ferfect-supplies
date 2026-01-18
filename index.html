@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Fur-fect Supplies</title>
+    <link rel="icon" type="image/png" href="image/logo.png"> 
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body onload="showSlides()">
+    <header>
+        <div class="logo">
+            <a href="index.html"><img src="image/logo.png" alt="Fur-fect Supplies Logo"></a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="login.html">Sign Up/Sign In</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="slideshow-container">
+                <div class="mySlides fade">
+                    <img src="image/home1.png" alt="Image 1">
+                  
+                </div>
+            
+                <div class="mySlides fade">
+                    <img src="image/home2.png" alt="Image 2">
+                </div>
+            
+                <div class="mySlides fade">
+                    <img src="image/home3.png" alt="Image 3">
+                </div>
+            
+                <div class="mySlides fade">
+                    <img src="image/home4.png" alt="Image 4">
+                   
+                </div>
+            </div>
+            <br>
+           <img src = "image/cart.png" alt = "shop icon" class="shop-icon"> <h1>SHOP NOW</h1>
+             <a href="shop.html" class="btn">Shop Now</a>
+        </section>
+       
+
+        <!-- About Us Section -->
+        <section class="about-us">
+            <div class="about-us-container">
+                <img src="image/logo.png" alt="Fur-fect Supplies Logo">
+                <h2>About Us</h2>
+                <p> Fer-Fect Supplies.lk – Sri Lanka’s #1 Premier Online Pet Store! </p>
+
+                <p> At Fer-FectSupplies.lk, we’re more than just a pet shop—we’re a community of pet lovers who believe that pets make life better! As Sri Lanka’s 
+                 largest premier online pet store, we offer a wide range of high-quality pet food and supplies to...</p>
+                <a href="about.html" class="btn">Read More</a></div>
+                <div class="carousel-caption">
+        </section>
+      
+
+        <!-- Customer Reviews Section -->
+        <section class="customer-reviews">
+            <h2>Customer Reviews</h2>
+            <div class="review-container">
+                <div class="customer-review">
+                    <div class="review-content">"Great product! Highly recommend."</div>
+                    <div class="customer-info">
+                        <div class="customer-name">John Doe</div>
+                      
+                    </div>
+                </div>
+
+                <div class="customer-review">
+                    <div class="review-content">"Great product! Highly recommend."</div>
+                    <div class="customer-info">
+                        <div class="customer-name">John Doe</div>
+                       
+                    </div>
+                </div>
+
+                <div class="customer-review">
+                    <div class="review-content">"Great product! Highly recommend."</div>
+                    <div class="customer-info">
+                        <div class="customer-name">John Doe</div>
+                      
+                    </div>
+                </div>
+
+                <div class="customer-review">
+                    <div class="review-content">"Great product! Highly recommend."</div>
+                    <div class="customer-info">
+                        <div class="customer-name">John Doe</div>
+                        
+                    </div>
+                </div>
+               
+            </div>
+        
+       <br>
+       
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <img src="image/location-icon.png" alt="Location Icon" class="footer-icon">
+                <p>No 567, George Street, Srilanka</p>
+            </div>
+            <div class="footer-section">
+                <img src="image/phone-icon.png" alt="Phone Icon" class="footer-icon">
+                <p>+94 123 456 789</p>
+            </div>
+            <div class="footer-section">
+                <img src="image/email-icon.png" alt="Email Icon" class="footer-icon">
+                <p>info@furfect.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 Ferfect. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        let slideIndex = 0;
+        function showSlides() {
+            let i;
+            let slides = document.getElementsByClassName("mySlides");
+            for (i = 0; i < slides.length; i++) {
+                slides[i].style.display = "none";  
+            }
+            slideIndex++;
+            if (slideIndex > slides.length) {slideIndex = 1}    
+            slides[slideIndex - 1].style.display = "block";  
+            setTimeout(showSlides, 2000); // Change image every 2 seconds
+        }
+    </script>
+    
+
+   
+</body>
+</html>

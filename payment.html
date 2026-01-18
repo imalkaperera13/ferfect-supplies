@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment - Fur-fect Supplies </title>
+    <link rel="icon" type="image/png" href="image/logo.png">
+    <link rel="stylesheet" href="css/payment.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="index.html"><img src="image/logo.png" alt="Fur-fect Supplies Logo"></a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="login.html">Sign Up/Sign In</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        
+
+
+        <div class="mainscreen"> 
+              <div class="card">
+                <div class="leftside">
+                  <img
+                    src="image/logo.png"
+                    class="product"
+                    alt="logo"
+                  />
+                </div>
+                <div class="rightside">
+                  <form action="">
+                    <h1>CheckOut</h1>
+                    <h2>Payment Information</h2>
+                    <p>Cardholder Name</p>
+                    <input type="text" class="inputbox" name="name" required />
+                    <p>Card Number</p>
+                    <input type="number" class="inputbox" name="card_number" id="card_number" required />
+        
+                    <p>Card Type</p>
+                    <select class="inputbox" name="card_type" id="card_type" required>
+                      <option value="">--Select a Card Type--</option>
+                      <option value="Visa">Visa</option>
+                      <option value="RuPay">RuPay</option>
+                      <option value="MasterCard">MasterCard</option>
+                    </select>
+        <div class="expcvv">
+        
+                    <p class="expcvv_text">Expiry</p>
+                    <input type="date" class="inputbox" name="exp_date" id="exp_date" required />
+        
+                    <p class="expcvv_text2">CVV</p>
+                    <input type="password" class="inputbox" name="cvv" id="cvv" required />
+                </div>
+                    <p></p>
+                    <button type="submit" class="button">CheckOut</button>
+                  </form>
+                </div>
+              </div>
+            </div>
+          
+        
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <img src="image/location-icon.png" alt="Location Icon" class="footer-icon">
+                <p>No 567, George Street, Srilanka</p>
+            </div>
+            <div class="footer-section">
+                <img src="image/phone-icon.png" alt="Phone Icon" class="footer-icon">
+                <p>+94 123 456 789</p>
+            </div>
+            <div class="footer-section">
+                <img src="image/email-icon.png" alt="Email Icon" class="footer-icon">
+                <p>info@furfect.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 Ferfect. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="carousel.js"></script>
+</body>
+</html>

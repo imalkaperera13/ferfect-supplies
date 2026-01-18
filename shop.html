@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - Fur-Fect Supplies</title>
+    <link rel="stylesheet" href="css/shop.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="index.html"><img src="image/logo.png" alt="Fur - fect Supplies Logo"></a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="login.html">Sign Up/Sign In</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <div class="cart-button-container">
+        <button class="cart-btn" onclick="toggleCart()">
+            Cart (<span id="cart-count">0</span>)
+        </button>
+    </div>
+    
+    <main>
+        <section class="shop">
+            <h1>Shop Our Collection</h1>
+            <div class="search-bar">
+                <input type="text" id="search" placeholder="Search for products...">
+                <button onclick="searchItems()">Search</button>
+            </div>
+            <h2>Dog</h2>
+            <div class="category" id="dog">
+                <!-- Generate Dog Items Here -->
+            </div>
+            <h2>Cat</h2>
+            <div class="category" id="cat">
+                <!-- Generate Cat Items Here -->
+            </div>
+            <h2>Bird</h2>
+            <div class="category" id="bird">
+                <!-- Generate Bird Items Here -->
+            </div>
+            <h2>Accessories</h2>
+            <div class="category" id="accessories">
+                <!-- Generate Accessories Items Here -->
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <img src="image/location-icon.png" alt="Location Icon" class="footer-icon">
+                <p>No 567, George Street, Srilanka</p>
+            </div>
+            <div class="footer-section">
+                <img src="image/phone-icon.png" alt="Phone Icon" class="footer-icon">
+                <p>+94 123 456 789</p>
+            </div>
+            <div class="footer-section">
+                <img src="image/email-icon.png" alt="Email Icon" class="footer-icon">
+                <p>info@furfect.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 Ferfect. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <div id="cart-overlay" class="cart-overlay">
+        <div class="cart-content">
+            <h2>Your Cart</h2>
+            <div id="cart-items" class="cart-items"></div>
+            <div class="cart-total">
+                <p>Total: Rs.<span id="cart-total">0.00</span></p>
+                <a href="payment.html" class="buy-now-btn">Buy Now</a>
+            </div>
+            <button class="close-cart" onclick="toggleCart()">Close</button>
+        </div>
+    </div>
+    
+    <!-- Product Detail Popup -->
+    <div id="product-popup" class="product-popup">
+        <div class="product-popup-content">
+            <span class="close-popup" onclick="closeProductPopup()">&times;</span>
+            <div class="product-popup-details">
+                <div class="product-popup-image">
+                    <img id="popup-image" src="" alt="Product Image">
+                </div>
+                <div class="product-popup-info">
+                    <h2 id="popup-name"></h2>
+                    <p class="product-price">Rs.<span id="popup-price"></span></p>
+                    <div class="product-description" id="popup-description">
+                        This premium quality product is specially designed for your pet's needs. Made with high-quality materials and with attention to detail.
+                    </div>
+                    <div class="product-popup-buttons">
+                        <button class="add-to-cart-btn" onclick="addToCartFromPopup(currentProductId)">Add to Cart</button>
+                        <a href="payment.html" class="buy-now-btn">Buy Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="shop.js"></script>
+</body>
+</html>

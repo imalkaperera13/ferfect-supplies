@@ -1,0 +1,164 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: url(../image/background.jpg);
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #634b36;
+    padding: 10px 20px;
+}
+
+.logo img {
+    height: 50px;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+/* Main Content Styles */
+main {
+    min-height: calc(100vh - 200px);
+    padding: 30px 20px 50px;
+}
+
+.terms-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.terms-header {
+    background-color: #ddb6ac;
+    padding: 30px;
+    text-align: center;
+    color: #634b36;
+}
+
+.terms-header h1 {
+    margin: 0 0 10px;
+    font-size: 32px;
+}
+
+.terms-header p {
+    margin: 0;
+    font-style: italic;
+}
+
+.terms-content {
+    padding: 40px;
+}
+
+.terms-section {
+    margin-bottom: 30px;
+}
+
+.terms-section h2 {
+    color: #634b36;
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+.terms-section p {
+    line-height: 1.6;
+    margin-bottom: 15px;
+    color: #444;
+}
+
+.terms-section ul {
+    padding-left: 20px;
+    margin-bottom: 15px;
+}
+
+.terms-section li {
+    margin-bottom: 8px;
+    line-height: 1.5;
+    color: #444;
+}
+
+.terms-footer {
+    background-color: #f5f5f5;
+    padding: 20px 40px;
+    border-top: 1px solid #e0e0e0;
+    font-weight: bold;
+    text-align: center;
+    color: #555;
+}
+
+/* Footer Styles */
+footer {
+    background-color: #39210d;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    width: 100%;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.footer-section {
+    display: flex;
+    align-items: center;
+}
+
+.footer-icon {
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
+}
+
+.footer-bottom {
+    margin-top: 20px;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    .terms-header {
+        padding: 20px;
+    }
+    
+    .terms-header h1 {
+        font-size: 24px;
+    }
+    
+    .terms-content {
+        padding: 20px;
+    }
+    
+    .terms-section h2 {
+        font-size: 18px;
+    }
+}

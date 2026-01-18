@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eukanuba Puppy Small Breed 7.5Kg</title>
+    <link rel="icon" type="image/png" href="icons/logo.png"> 
+    <link rel="stylesheet" href="styles.css">
+    <script src="cart.js" defer></script> <!-- Added JavaScript file -->
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="index.html">
+                <img src="icons/logo.png" alt="Website Logo">
+            </a>
+        </div>
+        <h1>FUR-FECT SUPPLIES  |  LOVE . CARE . WAG</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="aboutUs.html">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="cart.html">Cart</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="multi">
+            <h2>Eukanuba Puppy Small Breed 7.5Kg</h2>
+        </section>
+        <div class="breadcrumb">
+            <a href="index.html">Home</a> > <a href="products.html">Dog Food</a> > <span>Eukanuba Puppy Small Breed 7.5Kg</span>
+        </div>
+        <div class="product-container">
+            <div class="product-image">
+                <img src="dog food/Eukanuba.jpeg" alt="Eukanuba Puppy Small Breed 7.5Kg">
+            </div>
+            <div class="product-details">
+                <h1>Eukanuba Puppy Small Breed 7.5Kg</h1>
+                <p><strong>SKU:</strong> ABC04</p><br>
+                <h4>Rs. 21,700.00</h4><br>
+                <p><strong>Availability:</strong> Available</p>
+                <p><strong>Product Type:</strong> Dog Food - Wet Food</p>
+                <p class="description"><strong>Description:</strong> A scientifically formulated, complete, and balanced dry diet for small breed puppies.
+                    Supports optimal growth, health, and vitality with premium nutrition.</p>
+                
+                <label>Quantity:</label>
+                <div class="quantity">
+                    <button onclick="decreaseQuantity()">-</button>
+                    <input type="text" id="quantity" value="1" readonly>
+                    <button onclick="increaseQuantity()">+</button>
+                </div>
+
+                <button class="add-to-cart" onclick="addToCart('Eukanuba Puppy Small Breed 7.5Kg', 21700)">Add to Cart</button>
+
+                <a href="wishlist.html">
+                    <button class="wish-list">Add to Wish List</button>
+                </a><br><br>
+                <hr>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2025 Furfect Supplies. All rights reserved.</p> <!-- Fixed branding -->
+    </footer>
+</body>
+</html>
